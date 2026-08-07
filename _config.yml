@@ -1,1 +1,33 @@
-theme: minima
+# Configuración del sitio
+title: Mi Landing Page
+description: Landing page sencilla para GitHub Pages con Jekyll
+author: Tu Nombre
+email: tu@email.com
+baseurl: ""
+url: "https://tusuario.github.io"
+
+# Configuración de Jekyll
+markdown: kramdown
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Exclusiones
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+
+# Configuración de navegación (datos personalizados)
+data:
+  navigation:
+    features: Características
+    blog: Blog
+    contact: Contacto
+
+social:
+  twitter: Twitter
+  github: GitHub
+  linkedin: LinkedIn
